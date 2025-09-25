@@ -1,0 +1,72 @@
+/* pour S Ecrans(320pxS)*/
+@media screen and (min-width: 320px) {
+    .features{
+      
+      padding: 1.3rem;
+      flex-direction:column;
+      flex-wrap: wrap;
+      background-color:rgb(252, 253, 253);
+    }
+}
+
+/* pour L mobile de (375px)*/
+@media screen and (min-width: 375px) {
+    .feature{
+      flex-direction: column;
+      flex-wrap: wrap;
+      font-size: 1.1rem;
+    }
+         .features {
+       background-color: rgb(252, 253, 253);
+}
+}
+
+  /* pour M mobile (425px) */
+  @media screen and (min-width: 425px) {
+    .features {
+      flex-direction: row;
+      flex-wrap: wrap;
+      grid-template-rows: auto 1fr auto ;
+      background-color: rgb(252, 253, 253);
+    }
+
+    .feature {
+      flex: 1 1 calc(50% -1rem);
+    }
+  }
+
+  /* laptop avec écran(1024px)*/
+  @media screen and (min-idth: 1024px) {
+    .site.header{
+     padding: 2rem;
+     flex: auto;
+    }
+    .site-nav ul{
+      gap: 2rem;
+    }
+    .features{
+      font-size: 1.1em;
+      background-color: rgb(252, 253, 253);
+    }
+  }
+
+  /* laptop moyen (768px)*/
+  @media screen and (min-width:768px) {
+    .features{
+     background-color:rgb(252, 253, 253);
+      flex-direction: row;
+      gap: 1.5rem;
+    justify-content: space-around;
+    margin-left: -10%;
+      justify-content: space-around;
+      margin-left: -10%;
+    }
+  }
+
+  /* laptop (1440px)*/
+  @media screen and (min-width: 1440px) {
+         .features {
+   background-color: rgb(252, 253, 253);
+    
+  }
+ }
